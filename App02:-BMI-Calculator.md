@@ -19,11 +19,22 @@
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
-### Black Box **OR** Unit Tests 
+### Black Box 
+# Metric Tests (kg, m)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Normal min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 04 | Normal max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 05 | Overweight min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 06 | Overweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 07 | Obese I min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 08 | Obese I max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 09 | Obese II min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 10 | Obese II max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 11 | Obese III min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 12 | Obese III max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*

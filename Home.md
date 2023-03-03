@@ -1,1 +1,5 @@
-Welcome to the ImaanConsoleApps15 wiki!
+# **Welcome to my ConsoleApps Wiki**
+
+## Author
+
+Imaan Majid

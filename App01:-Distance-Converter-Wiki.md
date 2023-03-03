@@ -21,15 +21,6 @@ Screen shots showing that the outstanding features are working
 ![Screen shot 4 new](https://user-images.githubusercontent.com/114931648/222808427-6099fa3d-3104-4e5a-85ea-1b5a015e2047.png)
 
 
-
-## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
-
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
-
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -39,6 +30,30 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 07 | Metres to Kilometres | metres = 9.0 | 0.009 |  | |
+| 08 | Kilometres to Metres | kilometres = 6.7 | 6700 |  | |
+| 09 | Feet to Kilometres | Feet = 5.0 | 0.00152 |  | |
+| 10 | Kilometres to Feet | Kilometres = 13.6 | 44619 |  | |
+| 11 | Miles to Kilometres | miles = 6.0 | 9.656 |  | |
+| 12 | Kilometres to Miles | kilometres = 16 | 9.942 |  | |
+| 13 | Centimetres to Metres | centimetres = 45 | 0.45 |  | |
+| 14 | Metres to Centimetres | metres = 11 | 1100 |  | |
+| 15 | Centimetres to Kilometres | centimetres = 32 | 0.00032 |  | |
+| 16 | Kilometres to Centimetres | kilometres = 4.6 | 460000 |  | |
+| 17 | Centimetres to Miles | centimetres = 278 | 0.00173 |  | |
+| 18 | Miles to Centimetres | miles = 8.0 | 1287475.2 |  | |
+| 19 | Centimetres to Feet | Centimetres = 64 | 2.09974 |  | |
+| 20 | Feet to Centimetres | Feet = 12000 | 365760 |  | |
+| 21 | Metres to Milimetres | metres = 3.0 | 3000 |  | |
+| 22 | Milimetres to Metres | milimetres = 324 | 0.324 |  | |
+| 23 | Milimetres to Kilometres | milimetres = 934 | 0.000934 |  | |
+| 24 | Kilometres to Milimetres | kilometres = 6.0 | 6000000 |  | |
+| 25 | Centimetres to Milimetres | centimetres = 14 | 140 |  | |
+| 26 | Milimetres to Centimetres | milimetres = 70 | 7 |  | |
+| 27 | Miles to Milimetres | miles = 2.0 | 3218688 |  | |
+| 28 | Milimetres to Miles | milimetres = 322 | 0.0002 |  | |
+| 29 | Milimetres to Feet | milimetres = 49732 | 163 |  | |
+| 30 | Feet to Milimetres | feet = 4.0 | 1219.2 |  | |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |

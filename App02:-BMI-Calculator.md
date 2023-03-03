@@ -14,6 +14,10 @@
 
 ![BMI screenshot 1 Metric](https://user-images.githubusercontent.com/114931648/222828044-d848f0fc-81b5-4007-ad78-02206895d9e3.png)
 ![BMI screenshot 2 Imperial](https://user-images.githubusercontent.com/114931648/222828325-06b5cff1-5851-4165-bde4-a3e0702ec78f.png)
+![Screen shot BMI Invalid Choice](https://user-images.githubusercontent.com/114931648/222844633-cae7eefa-04b2-444a-9c4c-c4ecb149bdc2.png)
+![Invalid Number 2](https://user-images.githubusercontent.com/114931648/222845015-ec9a68c2-3ff5-4274-ae2e-23edbf97831b.png)
+
+
        
 ### BMI Chart Used
 

@@ -10,9 +10,7 @@
 1. Starting the Application
 2. Inputting values
 3. Outputting results
-4. Displaying a message to BAME groups    
-
-*Please replace this example console screen shot*    
+4. Displaying a message to BAME groups      
 
 ![BMI screenshot 1 Metric](https://user-images.githubusercontent.com/114931648/222828044-d848f0fc-81b5-4007-ad78-02206895d9e3.png)
 ![BMI screenshot 2 Imperial](https://user-images.githubusercontent.com/114931648/222828325-06b5cff1-5851-4165-bde4-a3e0702ec78f.png)

@@ -1,9 +1,7 @@
 ## UML Design 
-![Wiki First](https://user-images.githubusercontent.com/114931648/222781974-f0e31585-f6e6-4ed9-afc4-d10852f3d93f.png)
-
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![Wiki First](https://user-images.githubusercontent.com/114931648/222781974-f0e31585-f6e6-4ed9-afc4-d10852f3d93f.png)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 

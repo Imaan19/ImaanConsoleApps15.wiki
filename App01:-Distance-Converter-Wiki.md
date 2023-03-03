@@ -18,6 +18,8 @@ Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+![Screen shot 4](https://user-images.githubusercontent.com/114931648/222802904-6c29731b-ea52-4fd5-8381-76ece6b2f155.png)
+
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)

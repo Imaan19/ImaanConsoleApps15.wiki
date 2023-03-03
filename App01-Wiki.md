@@ -9,3 +9,4 @@ unit choice of 6 units, displaying the output
 of the conversion.
 
 # **Design**
+## **UML Activity Diagram**

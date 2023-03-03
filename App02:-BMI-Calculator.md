@@ -1,6 +1,7 @@
 ## Design
 ### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
+![BMI Diagram](https://user-images.githubusercontent.com/114931648/222823832-5e871901-b5d0-4813-b3cc-07f541058243.png)
+
 ### UML Class Diagram
 *The student should add a full class diagram here*
 ## Testing

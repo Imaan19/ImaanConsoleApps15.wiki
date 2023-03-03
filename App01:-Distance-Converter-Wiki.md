@@ -8,7 +8,7 @@
 ### Screen Shot 1 
 One Sample Conversion with valid data
 
-![Screen shot 1 distance converter](https://user-images.githubusercontent.com/114931648/222783114-6703a0bb-15c0-49bd-948a-11ed697ae1b0.png)
+![Screen shot 1 distance converter new](https://user-images.githubusercontent.com/114931648/222783622-ef306766-d2e7-41d3-9226-9b37ab067cd5.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)

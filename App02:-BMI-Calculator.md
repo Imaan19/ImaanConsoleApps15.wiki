@@ -25,16 +25,33 @@
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Normal min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 04 | Normal max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 05 | Overweight min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 06 | Overweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 07 | Obese I min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 08 | Obese I max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 09 | Obese II min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 10 | Obese II max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 11 | Obese III min | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 12 | Obese III max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Normal min | height = 1.625, weight = 50.0 | BMI = 18 |  |  |
+| 04 | Normal max | height = 1.625, weight = 65.9 | BMI = 24 |  |  |
+| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 |  |  |
+| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 |  |  |
+| 07 | Obese I min | height = 1.625, weight = 79.5 | BMI = 30 |  |  |
+| 08 | Obese I max | height = 1.625, weight = 93.2 | BMI = 35 |  |  |
+| 09 | Obese II min | height = 1.625, weight = 95.5 | BMI = 36 |  |  |
+| 10 | Obese II max | height = 1.625, weight = 97.7 | BMI = 37 |  |  |
+| 11 | Obese III min | height = 1.524, weight = 93.2 | BMI = 40 |  |  |
+| 12 | Obese III max | height = 1.524, weight = 97.7 | BMI = 42 |  |  |
+
+# Imperial Tests (lb, in)
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Underweight min | height = 63.976inch + 5.4feet, weight = 100lbs + 7.143st | BMI = 17 | 9.20 |  |
+| 02 | Underweight max | height = 63.976, weight = 105 | BMI = 18 |  |  |
+| 03 | Normal min | height = 63.976, weight = 110 | BMI = 18 |  |  |
+| 04 | Normal max | height = 63.976, weight = 145 | BMI = 24 |  |  |
+| 05 | Overweight min | height = 63.976, weight = 150 | BMI = 25 |  |  |
+| 06 | Overweight max | height = 63.976, weight = 170 | BMI = 29 |  |  |
+| 07 | Obese I min | height = 63.976, weight = 175 | BMI = 30 |  |  |
+| 08 | Obese I max | height = 63.976, weight = 205 | BMI = 35 |  |  |
+| 09 | Obese II min | height = 63.976, weight = 210 | BMI = 36 |  |  |
+| 10 | Obese II max | height = 63.976, weight = 215 | BMI = 37 |  |  |
+| 11 | Obese III min | height = 60, weight = 205 | BMI = 40 |  |  |
+| 12 | Obese III max | height = 60, weight = 215| BMI = 42 |  |  |
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*

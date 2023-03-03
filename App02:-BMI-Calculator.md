@@ -23,38 +23,35 @@
 # Metric Tests (kg, m)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Normal min | height = 1.625, weight = 50.0 | BMI = 18 |  |  |
-| 04 | Normal max | height = 1.625, weight = 65.9 | BMI = 24 |  |  |
-| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 |  |  |
-| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 |  |  |
-| 07 | Obese I min | height = 1.625, weight = 79.5 | BMI = 30 |  |  |
-| 08 | Obese I max | height = 1.625, weight = 93.2 | BMI = 35 |  |  |
-| 09 | Obese II min | height = 1.625, weight = 95.5 | BMI = 36 |  |  |
-| 10 | Obese II max | height = 1.625, weight = 97.7 | BMI = 37 |  |  |
-| 11 | Obese III min | height = 1.524, weight = 93.2 | BMI = 40 |  |  |
-| 12 | Obese III max | height = 1.524, weight = 97.7 | BMI = 42 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23 |  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.84 |  |
+| 03 | Normal min | height = 1.625, weight = 50.0 | BMI = 18 | 18.93 |  |
+| 04 | Normal max | height = 1.625, weight = 65.9 | BMI = 24 | 24.96 |  |
+| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25.83 |  |
+| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29.27 |  |
+| 07 | Obese I min | height = 1.625, weight = 79.5 | BMI = 30 | 30.11 |  |
+| 08 | Obese I max | height = 1.625, weight = 93.2 | BMI = 35 | 35.29 |  |
+| 09 | Obese II min | height = 1.625, weight = 95.5 | BMI = 36 | 36.17 |  |
+| 10 | Obese II max | height = 1.625, weight = 97.7 | BMI = 37 | 37 |  |
+| 11 | Obese III min | height = 1.549, weight = 97.7 | BMI = 40 | No Output |  |
+| 12 | Obese III max | height = 1.524, weight = 97.7 | BMI = 42 | No Output |  |
 
 # Imperial Tests (lb, in)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 63.976inch + 5.4feet, weight = 100lbs + 7.143st | BMI = 17 | 9.20 |  |
-| 02 | Underweight max | height = 63.976, weight = 105 | BMI = 18 |  |  |
-| 03 | Normal min | height = 63.976, weight = 110 | BMI = 18 |  |  |
-| 04 | Normal max | height = 63.976, weight = 145 | BMI = 24 |  |  |
-| 05 | Overweight min | height = 63.976, weight = 150 | BMI = 25 |  |  |
-| 06 | Overweight max | height = 63.976, weight = 170 | BMI = 29 |  |  |
-| 07 | Obese I min | height = 63.976, weight = 175 | BMI = 30 |  |  |
-| 08 | Obese I max | height = 63.976, weight = 205 | BMI = 35 |  |  |
-| 09 | Obese II min | height = 63.976, weight = 210 | BMI = 36 |  |  |
-| 10 | Obese II max | height = 63.976, weight = 215 | BMI = 37 |  |  |
-| 11 | Obese III min | height = 60, weight = 205 | BMI = 40 |  |  |
-| 12 | Obese III max | height = 60, weight = 215| BMI = 42 |  |  |
+| 01 | Underweight min | height = 63.976, weight = 100 | BMI = 17 | 17.71 |  |
+| 02 | Underweight max | height = 63.976, weight = 105 | BMI = 18 | 18.60 |  |
+| 03 | Normal min | height = 63.976, weight = 110 | BMI = 18 | 19.48 |  |
+| 04 | Normal max | height = 63.976, weight = 145 | BMI = 24 | 25.68 |  |
+| 05 | Overweight min | height = 63.976, weight = 150 | BMI = 25 | 26.57 |  |
+| 06 | Overweight max | height = 63.976, weight = 170 | BMI = 29 | 30.11 |  |
+| 07 | Obese I min | height = 63.976, weight = 175 | BMI = 30 | 31.00 |  |
+| 08 | Obese I max | height = 63.976, weight = 205 | BMI = 35 | 36.31 |  |
+| 09 | Obese II min | height = 63.976, weight = 210 | BMI = 36 | 37.20 |  |
+| 10 | Obese II max | height = 63.976, weight = 215 | BMI = 37 | 38.08 |  |
+| 11 | Obese III min | height = 60, weight = 205 | BMI = 40 | No Output |  |
+| 12 | Obese III max | height = 60, weight = 215 | BMI = 42 | No Output |  |
 
-
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*

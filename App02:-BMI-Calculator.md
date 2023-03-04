@@ -6,7 +6,8 @@
 ![BMI Diagram](https://user-images.githubusercontent.com/114931648/222823832-5e871901-b5d0-4813-b3cc-07f541058243.png)
 
 ### UML Class Diagram
-*The student should add a full class diagram here*
+![BMI Class Diagram](https://user-images.githubusercontent.com/114931648/222913646-f319c00e-4fca-40e2-a147-7660c2148933.png)
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*

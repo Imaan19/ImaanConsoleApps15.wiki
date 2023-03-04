@@ -9,13 +9,6 @@
 One Sample Conversion with valid data
 
 ![Screen shot 1 distance converter new](https://user-images.githubusercontent.com/114931648/222783622-ef306766-d2e7-41d3-9226-9b37ab067cd5.png)
-### Screen Shot 2 
-Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
-### Screen Shot 3
-Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 ![Screen shot 4 new](https://user-images.githubusercontent.com/114931648/222808427-6099fa3d-3104-4e5a-85ea-1b5a015e2047.png)

@@ -61,9 +61,8 @@
 
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a message for children.
+2. Hosting a web page for users to use the BMI Calculator
+3. Refactoring more bits of my code to make it more simple. 
+4. Create a graphical user interface. 
+5. Create a phone app version of the calculator. 

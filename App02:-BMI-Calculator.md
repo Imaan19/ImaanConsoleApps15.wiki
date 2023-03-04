@@ -1,3 +1,6 @@
+# Description
+**This is a BMI Calculator that calculates the BMI of the user and outputs the BMI as well as which weight class they belong in.**
+
 ## Design
 ### UML Activity Diagram
 ![BMI Diagram](https://user-images.githubusercontent.com/114931648/222823832-5e871901-b5d0-4813-b3cc-07f541058243.png)

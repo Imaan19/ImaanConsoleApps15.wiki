@@ -2,7 +2,8 @@
 ### Activity Diagram
 ![Wiki First](https://user-images.githubusercontent.com/114931648/222781974-f0e31585-f6e6-4ed9-afc4-d10852f3d93f.png)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![App01 Class Diagram](https://user-images.githubusercontent.com/114931648/222913915-08b06be5-6996-45c7-b20e-76cb988ffd5e.png)
+
 
 ## Required Screen Shots
 ### Screen Shot 1 

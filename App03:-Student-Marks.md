@@ -18,9 +18,8 @@
 ![UnitTest app03](https://user-images.githubusercontent.com/114931648/225733169-b412eb99-c3ac-4e20-935c-668905475b5b.png)
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add code to display the student grades as a pie chart.
+2. Refactore my code a bit more than it is.
+3. Creating a Webpage to add all 3 Apps.
+4. Try to create a mobile phone version app.
+5. Improve and tidy small bits of my coding

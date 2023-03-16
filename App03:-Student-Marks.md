@@ -3,7 +3,8 @@
 ![UML Diagram App3](https://user-images.githubusercontent.com/114931648/225732681-672b3ce5-5cff-4eac-b825-1d8c57517515.png)
 
 ### UML: Class Diagram 
-*to be inserted by the student*
+![Class Diagram App03](https://user-images.githubusercontent.com/114931648/225732783-f1af2f00-dec6-44c9-8433-153b12dc6cc1.png)
+
 ## Testing
 
 ### Console Screen Shot

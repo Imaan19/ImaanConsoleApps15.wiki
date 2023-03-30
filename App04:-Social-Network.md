@@ -7,7 +7,7 @@
 ## Posting a message:
 ![Social Network Test 1](https://user-images.githubusercontent.com/114931648/228827339-4d84599a-919e-4bd2-9d43-97176281d852.png)
 
-Posting an Image:
+## Posting an Image:
 ![Social Network Test 2](https://user-images.githubusercontent.com/114931648/228828271-be7a9efc-8765-43bc-8d97-e506e4a20308.png)
 
 

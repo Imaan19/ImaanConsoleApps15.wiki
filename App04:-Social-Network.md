@@ -4,8 +4,13 @@
 ### UML: Class Diagram
 
 ## Testing
+## Posting a message:
 ![Social Network Test 1](https://user-images.githubusercontent.com/114931648/228827339-4d84599a-919e-4bd2-9d43-97176281d852.png)
+
+Posting an Image:
 ![Social Network Test 2](https://user-images.githubusercontent.com/114931648/228828271-be7a9efc-8765-43bc-8d97-e506e4a20308.png)
+
+
 ![Social Network Test 3](https://user-images.githubusercontent.com/114931648/228829809-b5154c26-faef-498d-b050-519dd3761abe.png)
 ![Social Network Test 4](https://user-images.githubusercontent.com/114931648/228830089-0076e166-b96b-4e24-9ab9-5c0d988dd025.png)
 ![Social Network Test 5](https://user-images.githubusercontent.com/114931648/228830530-db3b91fb-a7d7-40ea-b9f3-b39c3efad4ec.png)

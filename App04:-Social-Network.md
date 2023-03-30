@@ -1,7 +1,10 @@
 ## Design
 ### UML: Use Case Diagram 
+![Case Diagram](https://user-images.githubusercontent.com/114931648/228911918-9be32858-da2f-4728-aa2a-c2bb0f120cff.png)
 
 ### UML: Class Diagram
+![App04 Class Diagram](https://user-images.githubusercontent.com/114931648/228915449-97118d94-c9c2-4276-a2fc-5571a2049a06.png)
+
 
 ## Testing
 ## Posting a message:
@@ -19,7 +22,7 @@
 ## Display Posts by an Author:
 ![Social Network Test 4](https://user-images.githubusercontent.com/114931648/228830089-0076e166-b96b-4e24-9ab9-5c0d988dd025.png)
 
-
+## Adding comments to a Post:
 ![Social Network Test 5](https://user-images.githubusercontent.com/114931648/228830530-db3b91fb-a7d7-40ea-b9f3-b39c3efad4ec.png)
 ![Social Network Test 6](https://user-images.githubusercontent.com/114931648/228830962-fa058549-6e70-4c93-b557-8fc9cab50e07.png)
 
@@ -30,16 +33,6 @@
 ## Unliking a Post:
 ![Social Network Test 11](https://user-images.githubusercontent.com/114931648/228839673-0e6a1c87-d185-4b8b-a23a-fecbbf0e9ec9.png)
 ![Social Network Test 12](https://user-images.githubusercontent.com/114931648/228839913-3b971aca-8426-42a4-bece-7f167b8c3e65.png)
-
-
-
-
-
-
-
-
-
-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*

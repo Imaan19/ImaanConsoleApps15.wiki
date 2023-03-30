@@ -10,6 +10,8 @@
 ## Posting an Image:
 ![Social Network Test 2](https://user-images.githubusercontent.com/114931648/228828271-be7a9efc-8765-43bc-8d97-e506e4a20308.png)
 
+## Removing a post:
+![Social Network Test 13](https://user-images.githubusercontent.com/114931648/228905370-32452199-1b0b-4a59-a3ad-146c037fd706.png)
 
 ![Social Network Test 3](https://user-images.githubusercontent.com/114931648/228829809-b5154c26-faef-498d-b050-519dd3761abe.png)
 ![Social Network Test 4](https://user-images.githubusercontent.com/114931648/228830089-0076e166-b96b-4e24-9ab9-5c0d988dd025.png)

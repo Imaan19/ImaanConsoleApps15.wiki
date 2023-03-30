@@ -11,11 +11,11 @@
 ![Social Network Test 5](https://user-images.githubusercontent.com/114931648/228830530-db3b91fb-a7d7-40ea-b9f3-b39c3efad4ec.png)
 ![Social Network Test 6](https://user-images.githubusercontent.com/114931648/228830962-fa058549-6e70-4c93-b557-8fc9cab50e07.png)
 
-Liking a Post:
+## Liking a Post:
 ![Social Network Test 7 ](https://user-images.githubusercontent.com/114931648/228831207-3d4e1d19-1c38-4ca8-b04b-559ac8c5e96c.png)
 ![Social Network Test 8](https://user-images.githubusercontent.com/114931648/228831470-5c5d2feb-c89a-43dd-8abc-a63907a0ba41.png)
 
-Unliking a Post:
+## Unliking a Post:
 ![Social Network Test 11](https://user-images.githubusercontent.com/114931648/228839673-0e6a1c87-d185-4b8b-a23a-fecbbf0e9ec9.png)
 ![Social Network Test 12](https://user-images.githubusercontent.com/114931648/228839913-3b971aca-8426-42a4-bece-7f167b8c3e65.png)
 

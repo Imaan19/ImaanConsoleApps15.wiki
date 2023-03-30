@@ -35,9 +35,9 @@
 ![Social Network Test 12](https://user-images.githubusercontent.com/114931648/228839913-3b971aca-8426-42a4-bece-7f167b8c3e65.png)
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. Extension: Try coding for a DisplayByDate method
+2. Try to create a Web version of this app
+3. Try to allow the user to save posts in a database
+4. Refactore my coding as much as I can. 
+5. Improvement to my coding, developing my learning in c#

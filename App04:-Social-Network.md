@@ -13,8 +13,13 @@
 ## Removing a post:
 ![Social Network Test 13](https://user-images.githubusercontent.com/114931648/228905370-32452199-1b0b-4a59-a3ad-146c037fd706.png)
 
+## Display All Posts:
 ![Social Network Test 3](https://user-images.githubusercontent.com/114931648/228829809-b5154c26-faef-498d-b050-519dd3761abe.png)
+
+## Display Posts by an Author:
 ![Social Network Test 4](https://user-images.githubusercontent.com/114931648/228830089-0076e166-b96b-4e24-9ab9-5c0d988dd025.png)
+
+
 ![Social Network Test 5](https://user-images.githubusercontent.com/114931648/228830530-db3b91fb-a7d7-40ea-b9f3-b39c3efad4ec.png)
 ![Social Network Test 6](https://user-images.githubusercontent.com/114931648/228830962-fa058549-6e70-4c93-b557-8fc9cab50e07.png)
 
